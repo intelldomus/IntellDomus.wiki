@@ -15,7 +15,7 @@
    *    1.3-Elaborazione parole(40) **Rosselli**<br />
    *    1.4-Esecuzione comandi (20) **Grassi**<br />
 
-2. Controllo temperatura, umidità e led (100) **Grassi**<br />
+2. Controllo temperatura, umidità e led (100)<br />
    *	2.1-Preparazione grafica (15) **Grassi**<br />
    *	2.2 Collegamento sensori all'Arduino (25) **Grassi**<br />
    *	2.3 Leggere i valori dai sensori (15) **Grassi**<br />
