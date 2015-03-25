@@ -3,7 +3,7 @@
    *  0.2-Schema ER(16) **Rosselli**<br />
    *  0.3-WBS(14) **Rosselli**<br />
    *  0.4-Pert e Gant(14) **Grassi e Rosselli** <br />
-   *  0.5-Mansionario(5) **Codognotto, Grassi e Rosselli** <br />
+   *  0.5-Mansionario(5) **Grassi e Rosselli** <br />
    *  0.6-Organigramma(5) **Grassi e Rosselli** <br />
    *  0.7-Matrice delle responsabilità(5) **Grassi e Rosselli** <br />
    *  0.8-Analisi fattibilità(10) **Codognotto**<br />
