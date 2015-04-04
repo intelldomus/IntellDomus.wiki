@@ -1,4 +1,5 @@
 Create table Amico(
+
 ID int auto_increment primary key,
 
 Nome varchar(30),
