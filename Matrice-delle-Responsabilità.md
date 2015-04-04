@@ -8,7 +8,7 @@
 <td>Deliverable </td> 
 </tr>
 <tr> 
-<td>Simone Codognotto (Analisi di mercato e Studio fattibilità)</td>
+<td>Simone Codognotto (Analisi di mercato, Studio fattibilità, Sviluppo Grafica)</td>
 <td> </td>
 <td>X </td>
 <td> </td>
@@ -17,7 +17,7 @@
 <td>X </td>
 </tr>
 <tr> 
-<td>Christian Grassi (Diagramma di Gantt e Pert) </td>
+<td>Christian Grassi (Diagramma di Gantt e Pert, Diagramma casi d'uso e Sequence diagram) </td>
 <td> </td>
 <td> </td>
 <td>X </td>
@@ -26,7 +26,7 @@
 <td>X </td>
 </tr>
 <tr> 
-<td>Marco Rosselli (Studio Fattibilità, Diagramma Gantt e Pert, WBS V1)</td>
+<td>Marco Rosselli (Studio Fattibilità, Diagramma Gantt e Pert, WBS V1, Er, Create Table)</td>
 <td>X </td>
 <td> </td>
 <td>X </td>
