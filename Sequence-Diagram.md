@@ -1,1 +1,1 @@
-![](https://dl.dropboxusercontent.com/s/fdwbhx24jgltf8p/sequence diagram.png)
+![](http://i57.tinypic.com/2cr90fp.png)
