@@ -43,7 +43,7 @@
      <td>Nome:</td><td>Sintesi Vocale</td>
    </tr>
    <tr>
-     <td>Descrizione:</td><td>Il sistema ascolta le parole dell'utente e le elabora</td>
+     <td>Descrizione:</td><td>Il sistema elabora le richieste dell'utente tramite sintesi vocale</td>
    </tr>
    <tr>
      <td>Attore Principale:</td><td>Utente</td>
