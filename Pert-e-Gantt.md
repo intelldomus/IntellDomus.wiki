@@ -1,1 +1,1 @@
-![](https://www.dropbox.com/s/01i59rvqwom6pvd/Immagine.jpg?dl=0)
+![](http://s18.postimg.org/rqaksmfah/Immagine.jpg)
